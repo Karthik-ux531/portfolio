@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Karthik E Anil | BCA Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Custom cursor (hidden on touch devices) -->
+  <div id="cursor-dot"></div><div id="cursor-ring"></div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav">
+    <a href="#home" class="logo glitch" data-text="KEA//">KEA//</a>
+    <button id="menu-btn" class="menu-btn" aria-label="Toggle menu">&#9776;</button>
+    <nav id="menu" class="menu">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+      <a href="#achievements">Achievements</a><a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a><a href="#activities">Activities</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-btn" class="icon-btn" aria-label="Toggle dark/light mode">&#9788;</button>
+    </nav>
+  </header>
+
+  <main>
+  <!-- ============ HERO ============ -->
+  <section id="home" class="hero">
+    <div class="floaters" aria-hidden="true">
+      <span class="glitch" data-text="&lt;/&gt;">&lt;/&gt;</span><span class="glitch" data-text="{ }">{ }</span>
+      <span class="glitch" data-text="01">01</span><span class="glitch" data-text="#">#</span>
+      <span class="glitch" data-text="py">py</span><span class="glitch" data-text=";">;</span>
+    </div>
+    <div class="hero-text">
+      <p class="tag">// SYSTEM ONLINE</p>
+      <h1 class="glitch" data-text="KARTHIK E ANIL">KARTHIK E ANIL</h1>
+      <h2>Design Technology &bull; <span id="typed"></span><span class="caret">|</span></h2>
+      <p class="muted">Jain University Kochi</p>
+      <p>An enthusiastic BCA student passionate about programming, technology, problem-solving, and building creative digital solutions. Currently exploring the world of computer science and developing practical skills through projects and continuous learning.</p>
+      <div class="btns">
+        <button class="btn primary" id="resume-btn">Download Resume</button>
+        <a class="btn ghost" href="#projects">View My Projects</a>
+      </div>
+      <div class="socials">
+        <a href="#" data-link="GitHub" class="social">GitHub</a>
+        <a href="#" data-link="LinkedIn" class="social">LinkedIn</a>
+      </div>
+    </div>
+    <div class="photo glitch" data-text="PHOTO"><img src="https://placehold.co/300x300/171717/FF3131?text=Your+Photo" alt="Profile photo placeholder of Karthik"></div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section reveal">
+    <h2 class="title">About Me</h2>
+    <div class="grid three">
+      <article class="card"><h3>Education</h3><p>First-year BCA student at Jain University Kochi. <em>(Edit: add your school details.)</em></p></article>
+      <article class="card"><h3>Why BCA?</h3><p>Write why you chose BCA, e.g. your first experience with programming or technology.</p></article>
+      <article class="card"><h3>Interests</h3><p>Programming, design technology, problem-solving, and creative digital solutions.</p></article>
+      <article class="card"><h3>Learning Goals</h3><p>Master programming fundamentals, build projects, learn data structures and Git.</p></article>
+      <article class="card"><h3>Programming Interests</h3><p>Web development, Python scripting, and interactive design. Edit to match yours.</p></article>
+      <article class="card"><h3>Career Aspirations</h3><p>Grow into a software or design-technology role through steady practice and projects.</p></article>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="section reveal">
+    <h2 class="title">Technical Skills</h2>
+    <p class="muted center">Click &times; on any skill you haven't learned yet to remove it.</p>
+    <div id="skills-box" class="grid two"></div>
+  </section>
+
+  <!-- ============ ACHIEVEMENTS ============ -->
+  <section id="achievements" class="section reveal spotlight">
+    <h2 class="title big">Achievements</h2>
+    <p class="muted center">Sample placeholders only. Replace them with your genuine achievements in script.js.</p>
+    <div id="filters" class="filters"></div>
+    <div id="ach-grid" class="grid three"></div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="section reveal">
+    <h2 class="title">Projects</h2>
+    <div id="proj-grid" class="grid three"></div>
+  </section>
+
+  <!-- ============ CERTIFICATIONS ============ -->
+  <section id="certifications" class="section reveal">
+    <h2 class="title">Certifications</h2>
+    <div id="cert-grid" class="grid three"></div>
+  </section>
+
+  <!-- ============ ACTIVITIES + EDUCATION ============ -->
+  <section id="activities" class="section reveal">
+    <h2 class="title">Workshops &amp; Activities</h2>
+    <ol id="activity-line" class="timeline"></ol>
+    <h2 class="title" style="margin-top:3rem">Education</h2>
+    <ol class="timeline">
+      <li><span class="date">Now</span><h3>Bachelor of Computer Applications (BCA)</h3><p>First Year &bull; Jain University Kochi</p></li>
+      <li><span class="date">Expected 2029</span><h3>Graduation</h3><p>Edit based on your course duration.</p></li>
+      <li><span class="date">Previous</span><h3>Higher Secondary (Add your details)</h3><p>School name, board, and year.</p></li>
+    </ol>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section reveal">
+    <h2 class="title">Contact</h2>
+    <div class="grid two">
+      <div class="card">
+        <h3>Let's connect</h3>
+        <p>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+        <p><a href="#" data-link="LinkedIn">LinkedIn</a> &bull; <a href="#" data-link="GitHub">GitHub</a></p>
+        <p class="muted">Location: Kochi, Kerala (optional)</p>
+      </div>
+      <form id="form" class="card" novalidate>
+        <label>Name<input id="f-name" type="text"></label><small class="err"></small>
+        <label>Email<input id="f-email" type="email"></label><small class="err"></small>
+        <label>Subject<input id="f-subject" type="text"></label><small class="err"></small>
+        <label>Message<textarea id="f-msg" rows="4"></textarea></label><small class="err"></small>
+        <button class="btn primary" type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+  </main>
+
+  <footer class="footer"><p>&copy; 2026 Karthik E Anil &bull; Built with HTML, CSS &amp; JavaScript</p></footer>
+  <button id="top-btn" class="top-btn" aria-label="Back to top">&uarr;</button>
+
+  <!-- Popup window -->
+  <div id="modal" class="modal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button id="modal-close" class="icon-btn close" aria-label="Close popup">&times;</button>
+      <h3 id="modal-title" class="glitch" data-text=""></h3>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
